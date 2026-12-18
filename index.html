@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-tPz7m4l/hSo/MxrrUnDi87tIClNOEfIRG+qYETZbro8='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Pz4t+ffBD9JapBYsRjkFLwn7yWaUGGanClILxs7DbHo='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -487,12 +487,12 @@ const mk=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;r
 
 /* ---------- watches (real photos) ---------- */
 const W=[
- {name:'Late Club',price:179,img:'hero.jpg',cut:'late_cut.webp',views:['late_cut.webp','late_front.webp','late_side.webp','late_back.webp'],disc:[0.499,0.499,0.364],aura:['#ff4fb8','#9b4dff','#2a0b3d'],pos:'50% 42%',tags:['Resina negra','Esfera a mano'],photos:['hero.jpg']},
- {name:'Iced Out',price:299,img:'c2.jpg',cut:'ice_cut.webp',views:['ice_cut.webp','ice_front.webp','ice_side.webp','ice_back.webp'],disc:[0.506,0.501,0.359],aura:['#7fdcff','#2f7fd6','#0a1a2e'],pos:'50% 50%',tags:['Full iced','Acero','Esfera hielo'],photos:['c2.jpg']},
- {name:'Black Ice',price:249,img:'m1.jpg',cut:'bi_cut.webp',views:['bi_cut.webp','bi_front.webp','bi_side.webp','bi_back.webp'],disc:[0.499,0.501,0.383],aura:['#eef1f6','#8a9099','#0c0c0e'],pos:'50% 50%',tags:['Frosted','Blanco mate','Esfera a mano'],photos:['m1.jpg']},
- {name:'Dark Ice',price:269,img:'m1.jpg',cut:'di_cut.webp',views:['di_cut.webp','di_front.webp','di_side.webp','di_back.webp'],disc:[0.498,0.502,0.382],aura:['#3fd0ff','#1f5bff','#04070d'],pos:'50% 50%',tags:['Frosted','Negro brillante','1 of 1'],photos:['m1.jpg','eng1.jpg']},
- {name:'White Inv',price:179,img:'m2.jpg',cut:'wi_cut.webp',views:['wi_cut.webp','wi_front.webp','wi_side.webp','wi_back.webp'],disc:[0.506,0.503,0.359],aura:['#4dffa6','#e8f3ee','#06110c'],pos:'50% 22%',tags:['Resina blanca','Lume flúor','Esfera ilustrada'],photos:['m2.jpg']},
- {name:'Rose Gold',price:499,img:'c3.jpg',cut:'rg_cut.webp',views:['rg_cut.webp','rg_front.webp','rg_side.webp','rg_back.webp'],disc:[0.498,0.501,0.378],aura:['#f4a882','#c0664a','#2a110b'],pos:'50% 40%',tags:['Oro rosa','Metálico','Full metal'],photos:['c3.jpg']}
+ {name:'Late Club',vid:[68515812475212,68515812507980],price:179,img:'hero.jpg',cut:'late_cut.webp',views:['late_cut.webp','late_front.webp','late_side.webp','late_back.webp'],disc:[0.499,0.499,0.364],aura:['#ff4fb8','#9b4dff','#2a0b3d'],pos:'50% 42%',tags:['Resina negra','Esfera a mano'],photos:['hero.jpg']},
+ {name:'Iced Out',vid:[68515814801740,68515814834508],price:299,img:'c2.jpg',cut:'ice_cut.webp',views:['ice_cut.webp','ice_front.webp','ice_side.webp','ice_back.webp'],disc:[0.506,0.501,0.359],aura:['#7fdcff','#2f7fd6','#0a1a2e'],pos:'50% 50%',tags:['Full iced','Acero','Esfera hielo'],photos:['c2.jpg']},
+ {name:'Black Ice',vid:[68515814867276,68515814900044],price:249,img:'m1.jpg',cut:'bi_cut.webp',views:['bi_cut.webp','bi_front.webp','bi_side.webp','bi_back.webp'],disc:[0.499,0.501,0.383],aura:['#eef1f6','#8a9099','#0c0c0e'],pos:'50% 50%',tags:['Frosted','Blanco mate','Esfera a mano'],photos:['m1.jpg']},
+ {name:'Dark Ice',vid:[68515815063884,68515815096652],price:269,img:'m1.jpg',cut:'di_cut.webp',views:['di_cut.webp','di_front.webp','di_side.webp','di_back.webp'],disc:[0.498,0.502,0.382],aura:['#3fd0ff','#1f5bff','#04070d'],pos:'50% 50%',tags:['Frosted','Negro brillante','1 of 1'],photos:['m1.jpg','eng1.jpg']},
+ {name:'White Inv',vid:[68515815194956,68515815227724],price:179,img:'m2.jpg',cut:'wi_cut.webp',views:['wi_cut.webp','wi_front.webp','wi_side.webp','wi_back.webp'],disc:[0.506,0.503,0.359],aura:['#4dffa6','#e8f3ee','#06110c'],pos:'50% 22%',tags:['Resina blanca','Lume flúor','Esfera ilustrada'],photos:['m2.jpg']},
+ {name:'Rose Gold',vid:[68515815260492,68515815293260],price:499,img:'c3.jpg',cut:'rg_cut.webp',views:['rg_cut.webp','rg_front.webp','rg_side.webp','rg_back.webp'],disc:[0.498,0.501,0.378],aura:['#f4a882','#c0664a','#2a110b'],pos:'50% 40%',tags:['Oro rosa','Metálico','Full metal'],photos:['c3.jpg']}
 ];
 const N=W.length;
 
@@ -778,12 +778,26 @@ function cartRender(){const C=$('#cart'),n=CART.length;$('#cartN').textContent=n
   $$('#cartList .rm').forEach(b=>b.onclick=()=>{const row=b.closest('.ci'),k=+row.dataset.k;row.classList.add('out');setTimeout(()=>{CART.splice(k,1);cartRender()},300)})}
 function cartOpen(on){$('#cart').classList.toggle('on',on);$('#cartScrim').classList.toggle('on',on);if(on){cartRender();menu(false)}}
 let engPending=false;
-function engLabel(){$('#payBtn').textContent=engPending?'Añadir a la cesta · '+eur(W[eW].price+49):'Grabar · 49 €'}
+function engLabel(){$('#payBtn').textContent='Añadir a la cesta · '+eur(W[eW].price+49)}
 $('#sBuy').onclick=()=>{if(sE){const i=sI;engPending=true;morphClose();setTimeout(()=>{engSet(i);mode('text');engLabel();document.getElementById('engraving').scrollIntoView({behavior:RM?'auto':'smooth'});
     setTimeout(()=>{const t=$('#engText');t.focus({preventScroll:true});t.select()},RM?50:900)},RM?50:650);return}
   CART.push({i:sI,eng:false});cartRender();$('#sBuy').classList.add('done');$('#cartBtn').classList.add('bump');setTimeout(()=>$('#cartBtn').classList.remove('bump'),450);setTimeout(()=>{morphClose();toast(W[sI].name+' añadido')},650)};
 $('#cartBtn').onclick=()=>cartOpen(!$('#cart').classList.contains('on'));$('#cartX').onclick=()=>cartOpen(false);$('#cartScrim').onclick=()=>cartOpen(false);
-$('#cartBrowse').onclick=()=>{cartOpen(false);scrollTo({top:0,behavior:'smooth'})};$('#cartGo').onclick=()=>toast('Demo · pago sin conectar');cartRender();
+$('#cartBrowse').onclick=()=>{cartOpen(false);scrollTo({top:0,behavior:'smooth'})};const SHOP='https://y002a0-nt.myshopify.com';
+const FONTN={serif:'Serif (EB Garamond)',script:'Script (Pinyon)',hand:'A mano (Caveat)'};
+async function shrink(f){const bm=await createImageBitmap(f),k=Math.min(1,2000/Math.max(bm.width,bm.height)),[c,x]=mk(Math.round(bm.width*k),Math.round(bm.height*k));x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(bm,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(r,'image/jpeg',.9))}
+async function upload(f){const b=await shrink(f);const r=await fetch('/api/up',{method:'POST',headers:{'Content-Type':'image/jpeg'},body:b});if(!r.ok)throw new Error('up');const j=await r.json();return j.url}
+const b64u=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+$('#cartGo').onclick=async()=>{if(!CART.length)return;const btn=$('#cartGo');if(btn.disabled)return;btn.disabled=true;const old=btn.textContent;btn.textContent='Preparando…';
+  try{const counts=new Map(),attrs=[];let firstProps=null;
+    for(let k=0;k<CART.length;k++){const it=CART[k],v=W[it.i],vid=v.vid[it.eng?1:0];counts.set(vid,(counts.get(vid)||0)+1);
+      if(it.eng){let val;if(it.img){if(!it.url)it.url=await upload(it.file);val='Imagen: '+it.url}else val='Texto: '+it.txt+' | Fuente: '+(FONTN[it.font]||it.font);
+        attrs.push(['Grabado '+(k+1)+' · '+v.name,val]);if(!firstProps&&k===0)firstProps={Grabado:val}}}
+    const items=[...counts].map(([id,q])=>id+':'+q).join(',');const qs=new URLSearchParams();
+    attrs.forEach(([a,b])=>qs.append('attributes['+a+']',b.slice(0,250)));if(firstProps&&[...counts.keys()][0]===W[CART[0].i].vid[1])qs.set('properties',b64u(firstProps));
+    location.href=SHOP+'/cart/'+items+(qs.toString()?'?'+qs:'')}
+  catch(e){toast('No se pudo subir la imagen, inténtalo de nuevo');btn.disabled=false;btn.textContent=old}};
+addEventListener('pageshow',()=>{const b=$('#cartGo');b.disabled=false;b.textContent='Finalizar compra'});cartRender();
 let tt;function toast(s){$('#toast').textContent=s;$('#toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('#toast').classList.remove('on'),2400)}
 function menu(on){$('#menu').classList.toggle('on',on);$('#menuScrim').classList.toggle('on',on);document.body.classList.toggle('menu',on);$('#menuBtn').setAttribute('aria-label',on?'Cerrar menú':'Menú');
   if(on){const y=scrollY+innerHeight*.4;let cur='top';['engraving','resenas','nosotros'].forEach(id=>{const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top+scrollY<=y)cur=id});$$('#menu a').forEach(a=>a.classList.toggle('cur',a.dataset.s===cur))}}
@@ -829,7 +843,7 @@ $$('#fonts button').forEach(b=>b.onclick=()=>{engFont=b.dataset.f;$$('#fonts but
 function mode(m){engMode=m;$('#mText').classList.toggle('on',m==='text');$('#mImg').classList.toggle('on',m==='img');
   $('#engText').classList.toggle('hide',m!=='text');$('#fonts').style.display=m==='text'?'flex':'none';$('#engUp').classList.toggle('hide',m==='text');if(m==='img'&&!engImg)$('#engFile').click();drawEng()}
 $('#mText').onclick=()=>mode('text');$('#mImg').onclick=()=>mode('img');
-async function useFile(f){if(!f||!f.type.startsWith('image/'))return;try{engImg=await createImageBitmap(f);$('#engUp').classList.add('has');drawEng()}catch(e){toast('No se pudo leer la imagen')}}
+let engFile=null;async function useFile(f){if(!f||!f.type.startsWith('image/'))return;try{engImg=await createImageBitmap(f);engFile=f;$('#engUp').classList.add('has');drawEng()}catch(e){toast('No se pudo leer la imagen')}}
 $('#engFile').onchange=e=>useFile(e.target.files[0]);
 eSec.addEventListener('dragover',e=>e.preventDefault());eSec.addEventListener('drop',e=>{e.preventDefault();const f=e.dataTransfer.files[0];if(f){mode('img');useFile(f)}});
 addEventListener('resize',()=>{engSize();drawEng()});
@@ -851,7 +865,7 @@ const eUp=()=>{et.drag=null;et.last=performance.now()};['pointerup','pointercanc
 let paying=false;
 $('#payBtn').onclick=()=>{if(paying)return;paying=true;const v=W[eW],pend=engPending;
   et.ft=180;setTimeout(()=>{et.ft=360},RM?0:1500);
-  setTimeout(()=>{et.ft=0;et.f-=360;if(pend){const txt=engMode==='text'?($('#engText').value||'').trim():'';CART.push({i:eW,eng:true,txt,img:engMode!=='text'});engPending=false;engLabel();paying=false;cartRender();cartOpen(true);toast(v.name+' + grabado añadido')}else payOpen()},RM?50:2900)};
+  setTimeout(()=>{et.ft=0;et.f-=360;{const txt=engMode==='text'?($('#engText').value||'').trim():'';if(engMode!=='text'&&!engFile){paying=false;toast('Sube primero tu imagen');return}CART.push({i:eW,eng:true,txt,font:engFont,file:engMode==='text'?null:engFile,img:engMode!=='text'});engPending=false;engLabel();paying=false;cartRender();cartOpen(true);toast(v.name+' + grabado añadido')}},RM?50:2900)};
 function payOpen(){const btn=$('#payBtn'),pc=$('#payCard'),v=W[eW];$('#payImg').src='img/'+v.cut;$('#payName').textContent=v.name;$('#payWhat').textContent=engMode==='text'?'Grabado · “'+(($('#engText').value||'').trim().slice(0,22))+'”':'Grabado · imagen';
   $('#payScrim').classList.add('on');if(RM){pc.classList.add('on');paying=false;return}
   const r0=btn.getBoundingClientRect();pc.style.visibility='hidden';pc.classList.add('on');const r1=pc.getBoundingClientRect();pc.classList.remove('on');pc.style.visibility='';
@@ -865,7 +879,7 @@ function payClose(){const btn=$('#payBtn'),pc=$('#payCard');if(!pc.classList.con
     {left:r0.left+'px',top:r0.top+'px',width:r0.width+'px',height:r0.height+'px',borderRadius:r0.height/2+'px',background:'#eeece8'}],{duration:600,easing:'cubic-bezier(.77,0,.18,1)',fill:'forwards'}).onfinish=()=>{btn.style.visibility='';m.remove()}}
 $('#payX').onclick=payClose;$('#payScrim').onclick=payClose;$('#payGo').onclick=()=>toast('Demo · login y pago sin conectar');
 addEventListener('keydown',e=>{if(e.key==='Escape')payClose()});
-engSet(0);
+engSet(0);engLabel();
 /* ---------- falling dollar bills, rendered as ASCII ---------- */
 const zone=$('#money'),ac=$('#ascii'),ax=ac.getContext('2d');
 const ab=document.createElement('canvas'),abx=ab.getContext('2d',{willReadFrequently:true});
