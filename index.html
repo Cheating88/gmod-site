@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-78I8DOxgL+s0BKWaQEam+n4VhjzHL8IKFg0dF1qmHwk='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-En6YVNXh5i9+i323Q28/076iWK6QTjfYb+kbD6XdvbY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -199,7 +199,8 @@ body.menu #menuBtn svg path{d:path("M3 1l12 10M3 11l12-10")}
 #ascii{position:sticky;top:0;display:block;width:100%;height:100svh;margin-bottom:-100svh;pointer-events:none;z-index:-1}
 #money>section,#money>footer{position:relative}
 #engraving{gap:clamp(8px,1.6svh,18px);padding-top:70px;--ea1:#ff4fb8;--ea2:#9b4dff}
-.step video,.vid video{pointer-events:none;-webkit-touch-callout:none}
+#stepRail{overscroll-behavior:contain;touch-action:pan-x pan-y}#revStage{touch-action:pan-y;overscroll-behavior:contain}
+.fv{pointer-events:none;-webkit-touch-callout:none;background:#000 center/cover no-repeat}
 #engTitle,.fxT{position:relative;font-family:var(--disp);font-weight:700;font-size:min(15vw,10svh,120px);line-height:.86;text-transform:uppercase;color:#07070a;-webkit-text-stroke:1.4px var(--ea1);text-shadow:0 0 18px color-mix(in srgb,var(--ea1) 45%,transparent);letter-spacing:.01em;padding:0 10px}
 #engTitle::before,.fxT::before{will-change:transform,opacity;content:attr(data-t);position:absolute;inset:0 10px;z-index:-1;color:transparent;-webkit-text-stroke:0;text-shadow:3px 4px 0 color-mix(in srgb,var(--ea1) 30%,transparent),6px 9px 0 color-mix(in srgb,var(--ea1) 24%,transparent),9px 14px 0 color-mix(in srgb,var(--ea2) 20%,transparent),12px 19px 0 color-mix(in srgb,var(--ea2) 15%,transparent),15px 24px 0 color-mix(in srgb,var(--ea2) 10%,transparent),18px 29px 0 color-mix(in srgb,var(--ea2) 6%,transparent);filter:blur(1.2px);animation:trailw 3.2s ease-in-out infinite}
 @keyframes trailw{50%{transform:translate(3px,2px) skewX(-3deg);opacity:.75}}
@@ -311,7 +312,7 @@ body.menu #menuBtn svg path{d:path("M3 1l12 10M3 11l12-10")}
 #stepRail::-webkit-scrollbar{display:none}
 .step{position:relative;flex:none;height:100%;aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:#000;scroll-snap-align:center;transform:scale(.88);opacity:.4;filter:saturate(.6);transition:transform .6s var(--out),opacity .5s,filter .5s;box-shadow:0 30px 60px -24px rgba(0,0,0,.9),inset 0 0 0 1px rgba(255,255,255,.1);cursor:pointer}
 .step.on{transform:none;opacity:1;filter:none;cursor:default;box-shadow:0 30px 60px -24px rgba(0,0,0,.9),0 0 50px -22px rgba(232,236,242,.6),inset 0 0 0 1px rgba(255,255,255,.22)}
-.step video{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.step .fv{width:100%;height:100%;display:block}
 .step .sn{position:absolute;left:16px;top:14px;z-index:2;font-family:var(--disp);font-weight:700;font-size:44px;line-height:1;color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.85);text-shadow:0 2px 12px rgba(0,0,0,.4)}
 .step .wm{position:absolute;right:14px;bottom:14px;z-index:2;font:600 10px ui-monospace,Menlo,monospace;letter-spacing:.18em;color:rgba(255,255,255,.7);text-shadow:0 1px 3px rgba(0,0,0,.6)}
 .step::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.35),transparent 22%,transparent 80%,rgba(0,0,0,.35));pointer-events:none}
@@ -325,7 +326,7 @@ body.menu #menuBtn svg path{d:path("M3 1l12 10M3 11l12-10")}
 #revStage{position:relative;flex:none;width:100%;height:min(calc(100svh - 76px - 26px - 10svh - 3svh - 74px),560px,118vw);margin-top:clamp(14px,3svh,40px);perspective:1100px;touch-action:pan-y;user-select:none}
 .vid{position:absolute;left:50%;top:0;height:100%;aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:#000;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .6s,opacity .6s;will-change:transform;cursor:pointer;box-shadow:0 30px 60px -20px rgba(0,0,0,.9),inset 0 0 0 1px rgba(255,255,255,.1)}
 .vid.on{cursor:default;box-shadow:0 30px 60px -20px rgba(0,0,0,.9),0 0 60px -20px var(--ea1),inset 0 0 0 1px color-mix(in srgb,var(--ea1) 40%,transparent)}
-.vid video{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.vid .fv{width:100%;height:100%;display:block}
 .vid::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 3px,rgba(0,0,0,.14) 3px 4px);pointer-events:none;opacity:.8}
 .vid::before{content:"";position:absolute;left:0;right:0;top:0;height:18%;z-index:1;background:linear-gradient(transparent,rgba(255,255,255,.07),transparent);pointer-events:none;animation:scan 4.5s linear infinite;will-change:transform}
 .vid:not(.on)::before{animation:none;opacity:0}
@@ -403,10 +404,10 @@ footer small{font-size:11px;color:#6f6c67}
 <section class="blk" id="proceso">
   <h2 class="fxT" id="stepNum" data-t="01">01<i>PROCESO</i><i>/ 04</i></h2>
   <div id="stepRail">
-    <div class="step" data-i="0"><video src="step1.mp4" poster="img/s1.jpg" muted playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Paso 1"></video><span class="sn">01</span><span class="wm" aria-hidden="true">G-MOD</span></div>
-    <div class="step" data-i="1"><video src="step2.mp4" poster="img/s2.jpg" muted playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Paso 2"></video><span class="sn">02</span><span class="wm" aria-hidden="true">G-MOD</span></div>
-    <div class="step" data-i="2"><video src="step3.mp4" poster="img/s3.jpg" muted playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Paso 3"></video><span class="sn">03</span><span class="wm" aria-hidden="true">G-MOD</span></div>
-    <div class="step" data-i="3"><video src="step4.mp4" poster="img/s4.jpg" muted playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Paso 4"></video><span class="sn">04</span><span class="wm" aria-hidden="true">G-MOD</span></div>
+    <div class="step" data-i="0"><canvas class="fv" data-clip="step1" data-n="75" data-loop="0" role="img" aria-label="Paso 1" style="background-image:url(img/s1.jpg)"></canvas><span class="sn">01</span><span class="wm" aria-hidden="true">G-MOD</span></div>
+    <div class="step" data-i="1"><canvas class="fv" data-clip="step2" data-n="75" data-loop="0" role="img" aria-label="Paso 2" style="background-image:url(img/s2.jpg)"></canvas><span class="sn">02</span><span class="wm" aria-hidden="true">G-MOD</span></div>
+    <div class="step" data-i="2"><canvas class="fv" data-clip="step3" data-n="75" data-loop="0" role="img" aria-label="Paso 3" style="background-image:url(img/s3.jpg)"></canvas><span class="sn">03</span><span class="wm" aria-hidden="true">G-MOD</span></div>
+    <div class="step" data-i="3"><canvas class="fv" data-clip="step4" data-n="74" data-loop="0" role="img" aria-label="Paso 4" style="background-image:url(img/s4.jpg)"></canvas><span class="sn">04</span><span class="wm" aria-hidden="true">G-MOD</span></div>
   </div>
   <div id="stepBars"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
 </section>
@@ -414,11 +415,11 @@ footer small{font-size:11px;color:#6f6c67}
 <section class="blk" id="resenas">
   <h2 class="fxT" id="revTitle" data-t="Reseñas">Reseñas<i>SECTION 09</i><i>★ 5.0 / 5</i></h2>
   <div id="revStage">
-    <div class="vid" data-i="0"><video src="rev4.mp4" poster="img/v4.jpg" muted loop playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Reseña en vídeo 1"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 01</em></a></div>
-    <div class="vid" data-i="1"><video src="rev5.mp4" poster="img/v5.jpg" muted loop playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Reseña en vídeo 2"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 02</em></a></div>
-    <div class="vid" data-i="2"><video src="rev7.mp4" poster="img/v7.jpg" muted loop playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Reseña en vídeo 3"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 03</em></a></div>
-    <div class="vid" data-i="3"><video src="rev6.mp4" poster="img/v6.jpg" muted loop playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Reseña en vídeo 4"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 04</em></a></div>
-    <div class="vid" data-i="4"><video src="rev8.mp4" poster="img/v8.jpg" muted loop playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Reseña en vídeo 5"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 05</em></a></div>
+    <div class="vid" data-i="0"><canvas class="fv" data-clip="rev4" data-n="85" data-loop="1" data-a="rev4.m4a" role="img" aria-label="Reseña en vídeo 1" style="background-image:url(img/v4.jpg)"></canvas><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 01</em></a></div>
+    <div class="vid" data-i="1"><canvas class="fv" data-clip="rev5" data-n="78" data-loop="1" data-a="rev5.m4a" role="img" aria-label="Reseña en vídeo 2" style="background-image:url(img/v5.jpg)"></canvas><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 02</em></a></div>
+    <div class="vid" data-i="2"><canvas class="fv" data-clip="rev7" data-n="39" data-loop="1" data-a="rev7.m4a" role="img" aria-label="Reseña en vídeo 3" style="background-image:url(img/v7.jpg)"></canvas><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 03</em></a></div>
+    <div class="vid" data-i="3"><canvas class="fv" data-clip="rev6" data-n="235" data-loop="1" role="img" aria-label="Reseña en vídeo 4" style="background-image:url(img/v6.jpg)"></canvas><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 04</em></a></div>
+    <div class="vid" data-i="4"><canvas class="fv" data-clip="rev8" data-n="115" data-loop="1" role="img" aria-label="Reseña en vídeo 5" style="background-image:url(img/v8.jpg)"></canvas><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 05</em></a></div>
   </div>
   <div id="revCtl"><div id="revDots"></div><button id="revSnd" aria-label="Activar sonido"><span class="eq"><i></i><i></i><i></i><i></i></span></button></div>
 </section>
@@ -764,10 +765,26 @@ $('#legalX').onclick=legalClose;$('#legalScrim').onclick=legalClose;
 
 /* ---------- dudas: one-open accordion ---------- */
 {const QA=$$('.qa');QA.forEach(q=>q.querySelector('button').addEventListener('click',()=>{const was=q.classList.contains('on');QA.forEach(o=>{o.classList.remove('on');o.querySelector('button').setAttribute('aria-expanded','false')});if(!was){q.classList.add('on');q.querySelector('button').setAttribute('aria-expanded','true')}}))}
-/* vídeos siempre dentro de la página (iOS e in-app browsers abrían pantalla completa) */
-$$('video').forEach(v=>{v.playsInline=true;v.setAttribute('playsinline','');v.setAttribute('webkit-playsinline','');v.disablePictureInPicture=true;v.addEventListener('webkitbeginfullscreen',()=>{try{v.webkitExitFullscreen()}catch(e){}});});
+/* ---------- vídeos sin <video>: fotogramas en hojas JPG pintados en canvas (nunca pantalla completa, también en
+   navegadores de Instagram/TikTok). API mínima de <video>: play, pause, currentTime, duration, muted, loop, ended, timeupdate */
+function FP(cv){const D=cv.dataset,clip=D.clip,n=+D.n,fps=15,per=48,cols=6,fw=288,fh=512,ctx=cv.getContext('2d');cv.width=fw;cv.height=fh;
+ const sheets=[],nS=Math.ceil(n/per),L={};let t=0,playing=false,last=0,raf=0,lastF=-1,m=true;const au=D.a?new Audio():null;if(au){au.preload='none';au.loop=D.loop==='1'}
+ const ok=k=>{const im=sheets[k];return im&&im.complete&&im.naturalWidth>0};
+ const load=k=>{if(k>=nS||sheets[k])return;const im=new Image();im.decoding='async';im.onload=()=>{lastF=-1;draw()};im.src=`img/fr_${clip}_${k}.jpg`;sheets[k]=im};
+ function draw(){const f=Math.min(n-1,Math.floor(t*fps)),k=Math.floor(f/per);load(k);if(f%per>per-12)load(k+1);if(!ok(k)||f===lastF)return;lastF=f;const i=f%per;ctx.drawImage(sheets[k],(i%cols)*fw,Math.floor(i/cols)*fh,fw,fh,0,0,fw,fh);cv.style.backgroundImage='none'}
+ const emit=e=>(L[e]||[]).forEach(f=>f());
+ const o={duration:n/fps,loop:D.loop==='1',preload:'none',addEventListener(e,f){(L[e]=L[e]||[]).push(f)},
+  get currentTime(){return t},set currentTime(v){t=Math.max(0,v);if(au&&au.src)try{au.currentTime=t}catch(e){};lastF=-1;draw()},
+  get muted(){return m},set muted(v){m=!!v;if(!au)return;if(m)au.pause();else if(playing){if(!au.src)au.src=D.a;try{au.currentTime=t}catch(e){}au.play().catch(()=>{})}},
+  play(){if(playing)return Promise.resolve();playing=true;load(0);draw();last=performance.now();if(au&&!m){if(!au.src)au.src=D.a;try{au.currentTime=t}catch(e){}au.play().catch(()=>{})}cancelAnimationFrame(raf);raf=requestAnimationFrame(step);return Promise.resolve()},
+  pause(){playing=false;cancelAnimationFrame(raf);if(au)au.pause()}};
+ function step(now){if(!playing)return;const dt=Math.min(.1,(now-last)/1000);last=now;
+  if(au&&!m&&!au.paused&&au.currentTime>0)t=au.currentTime;else if(ok(Math.floor(Math.min(n-1,Math.floor(t*fps))/per)))t+=dt;
+  if(t>=o.duration){if(o.loop){t%=o.duration}else{t=o.duration-1e-3;draw();playing=false;emit('ended');return}}
+  draw();emit('timeupdate');raf=requestAnimationFrame(step)}
+ return o}
 /* ---------- proceso: numbered step carousel, auto-advance like stories ---------- */
-{const rail=$('#stepRail'),ST=$$('.step'),SV=ST.map(x=>x.querySelector('video')),BARS=$$('#stepBars i'),num=$('#stepNum');let cur=0,vis=false,raf=0;
+{const rail=$('#stepRail'),ST=$$('.step'),SV=ST.map(x=>FP(x.querySelector('.fv'))),BARS=$$('#stepBars i'),num=$('#stepNum');let cur=0,vis=false,raf=0;
  const center=i=>{const el=ST[i];rail.scrollTo({left:el.offsetLeft-(rail.clientWidth-el.offsetWidth)/2,behavior:RM?'auto':'smooth'})};
  function setCur(i){if(i===cur&&ST[i].classList.contains('on'))return;cur=i;ST.forEach((el,k)=>el.classList.toggle('on',k===i));BARS.forEach((b,k)=>{b.classList.toggle('done',k<i);b.firstChild.style.transform=k<i?'':'scaleX(0)'});
   const t=String(i+1).padStart(2,'0');num.classList.add('sw');setTimeout(()=>{num.firstChild.nodeValue=t;num.dataset.t=t;num.classList.remove('sw')},180);play()}
@@ -983,7 +1000,7 @@ function drawBills(t,dt){abx.setTransform(1,0,0,1,0,0);abx.fillStyle='#000';abx.
   for(let y=0;y<rows;y++){const o=y*cols*4,py=(y*cy)|0;for(let x=0;x<cols;x++){const v=d[o+x*4];if(v<11)continue;const L=v/255;ax.drawImage(AC,Math.min(NR-1,(L*NR)|0)*gw,Math.min(5,1+((L*5)|0))*gh,gw,gh,(x*cx)|0,py,gw,gh)}}}
 const BKC=[0,1,2,3,4,5].map(bk=>`rgba(120,222,152,${(.07+bk*.085).toFixed(3)})`);
 /* ---------- reviews: 3D carousel, REC overlay, sound ---------- */
-const RV=$$('.vid'),rvV=RV.map(v=>v.querySelector('video'));$('#revDots').innerHTML=RV.map(()=>'<i></i>').join('');let rvC=Math.floor((RV.length-1)/2),rvVis=false,rvSnd=false;
+const RV=$$('.vid'),rvV=RV.map(v=>FP(v.querySelector('.fv')));$('#revDots').innerHTML=RV.map(()=>'<i></i>').join('');let rvC=Math.floor((RV.length-1)/2),rvVis=false,rvSnd=false;
 function rvLay(){const mob=innerWidth<700;RV.forEach((el,i)=>{let d=i-rvC;const a=Math.abs(d);el.style.visibility=a>2?'hidden':'';
   el.style.transform=`translateX(calc(-50% + ${d*(mob?58:72)}%)) translateZ(${-a*(mob?190:150)}px) rotateY(${-d*(mob?38:28)}deg)`;
   el.style.filter=a?'brightness(.45) saturate(.7)':'';el.style.zIndex=10-a;el.classList.toggle('on',!a)});
