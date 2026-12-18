@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+XLZiFOzMhy8ivNO0jYCOOuYHFrUmpT/mWuGVvyjZJo='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-78I8DOxgL+s0BKWaQEam+n4VhjzHL8IKFg0dF1qmHwk='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -199,6 +199,7 @@ body.menu #menuBtn svg path{d:path("M3 1l12 10M3 11l12-10")}
 #ascii{position:sticky;top:0;display:block;width:100%;height:100svh;margin-bottom:-100svh;pointer-events:none;z-index:-1}
 #money>section,#money>footer{position:relative}
 #engraving{gap:clamp(8px,1.6svh,18px);padding-top:70px;--ea1:#ff4fb8;--ea2:#9b4dff}
+.step video,.vid video{pointer-events:none;-webkit-touch-callout:none}
 #engTitle,.fxT{position:relative;font-family:var(--disp);font-weight:700;font-size:min(15vw,10svh,120px);line-height:.86;text-transform:uppercase;color:#07070a;-webkit-text-stroke:1.4px var(--ea1);text-shadow:0 0 18px color-mix(in srgb,var(--ea1) 45%,transparent);letter-spacing:.01em;padding:0 10px}
 #engTitle::before,.fxT::before{will-change:transform,opacity;content:attr(data-t);position:absolute;inset:0 10px;z-index:-1;color:transparent;-webkit-text-stroke:0;text-shadow:3px 4px 0 color-mix(in srgb,var(--ea1) 30%,transparent),6px 9px 0 color-mix(in srgb,var(--ea1) 24%,transparent),9px 14px 0 color-mix(in srgb,var(--ea2) 20%,transparent),12px 19px 0 color-mix(in srgb,var(--ea2) 15%,transparent),15px 24px 0 color-mix(in srgb,var(--ea2) 10%,transparent),18px 29px 0 color-mix(in srgb,var(--ea2) 6%,transparent);filter:blur(1.2px);animation:trailw 3.2s ease-in-out infinite}
 @keyframes trailw{50%{transform:translate(3px,2px) skewX(-3deg);opacity:.75}}
@@ -402,10 +403,10 @@ footer small{font-size:11px;color:#6f6c67}
 <section class="blk" id="proceso">
   <h2 class="fxT" id="stepNum" data-t="01">01<i>PROCESO</i><i>/ 04</i></h2>
   <div id="stepRail">
-    <div class="step" data-i="0"><video src="step1.mp4" poster="img/s1.jpg" muted playsinline preload="metadata" aria-label="Paso 1"></video><span class="sn">01</span><span class="wm" aria-hidden="true">G-MOD</span></div>
-    <div class="step" data-i="1"><video src="step2.mp4" poster="img/s2.jpg" muted playsinline preload="metadata" aria-label="Paso 2"></video><span class="sn">02</span><span class="wm" aria-hidden="true">G-MOD</span></div>
-    <div class="step" data-i="2"><video src="step3.mp4" poster="img/s3.jpg" muted playsinline preload="metadata" aria-label="Paso 3"></video><span class="sn">03</span><span class="wm" aria-hidden="true">G-MOD</span></div>
-    <div class="step" data-i="3"><video src="step4.mp4" poster="img/s4.jpg" muted playsinline preload="metadata" aria-label="Paso 4"></video><span class="sn">04</span><span class="wm" aria-hidden="true">G-MOD</span></div>
+    <div class="step" data-i="0"><video src="step1.mp4" poster="img/s1.jpg" muted playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Paso 1"></video><span class="sn">01</span><span class="wm" aria-hidden="true">G-MOD</span></div>
+    <div class="step" data-i="1"><video src="step2.mp4" poster="img/s2.jpg" muted playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Paso 2"></video><span class="sn">02</span><span class="wm" aria-hidden="true">G-MOD</span></div>
+    <div class="step" data-i="2"><video src="step3.mp4" poster="img/s3.jpg" muted playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Paso 3"></video><span class="sn">03</span><span class="wm" aria-hidden="true">G-MOD</span></div>
+    <div class="step" data-i="3"><video src="step4.mp4" poster="img/s4.jpg" muted playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Paso 4"></video><span class="sn">04</span><span class="wm" aria-hidden="true">G-MOD</span></div>
   </div>
   <div id="stepBars"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
 </section>
@@ -413,11 +414,11 @@ footer small{font-size:11px;color:#6f6c67}
 <section class="blk" id="resenas">
   <h2 class="fxT" id="revTitle" data-t="Reseñas">Reseñas<i>SECTION 09</i><i>★ 5.0 / 5</i></h2>
   <div id="revStage">
-    <div class="vid" data-i="0"><video src="rev4.mp4" poster="img/v4.jpg" muted loop playsinline preload="metadata" aria-label="Reseña en vídeo 1"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 01</em></a></div>
-    <div class="vid" data-i="1"><video src="rev5.mp4" poster="img/v5.jpg" muted loop playsinline preload="metadata" aria-label="Reseña en vídeo 2"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 02</em></a></div>
-    <div class="vid" data-i="2"><video src="rev7.mp4" poster="img/v7.jpg" muted loop playsinline preload="metadata" aria-label="Reseña en vídeo 3"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 03</em></a></div>
-    <div class="vid" data-i="3"><video src="rev6.mp4" poster="img/v6.jpg" muted loop playsinline preload="metadata" aria-label="Reseña en vídeo 4"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 04</em></a></div>
-    <div class="vid" data-i="4"><video src="rev8.mp4" poster="img/v8.jpg" muted loop playsinline preload="metadata" aria-label="Reseña en vídeo 5"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 05</em></a></div>
+    <div class="vid" data-i="0"><video src="rev4.mp4" poster="img/v4.jpg" muted loop playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Reseña en vídeo 1"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 01</em></a></div>
+    <div class="vid" data-i="1"><video src="rev5.mp4" poster="img/v5.jpg" muted loop playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Reseña en vídeo 2"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 02</em></a></div>
+    <div class="vid" data-i="2"><video src="rev7.mp4" poster="img/v7.jpg" muted loop playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Reseña en vídeo 3"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 03</em></a></div>
+    <div class="vid" data-i="3"><video src="rev6.mp4" poster="img/v6.jpg" muted loop playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Reseña en vídeo 4"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 04</em></a></div>
+    <div class="vid" data-i="4"><video src="rev8.mp4" poster="img/v8.jpg" muted loop playsinline webkit-playsinline x5-playsinline disablepictureinpicture disableremoteplayback controlslist="nofullscreen nodownload noremoteplayback" preload="metadata" aria-label="Reseña en vídeo 5"></video><span class="cn"></span><span class="wm" aria-hidden="true">G-MOD</span><span class="tc">00:00:00</span><span class="wm2" aria-hidden="true">G-MOD · PROOF</span><a class="lab" href="#engraving">★★★★★ <em>Grabado · 05</em></a></div>
   </div>
   <div id="revCtl"><div id="revDots"></div><button id="revSnd" aria-label="Activar sonido"><span class="eq"><i></i><i></i><i></i><i></i></span></button></div>
 </section>
@@ -763,6 +764,8 @@ $('#legalX').onclick=legalClose;$('#legalScrim').onclick=legalClose;
 
 /* ---------- dudas: one-open accordion ---------- */
 {const QA=$$('.qa');QA.forEach(q=>q.querySelector('button').addEventListener('click',()=>{const was=q.classList.contains('on');QA.forEach(o=>{o.classList.remove('on');o.querySelector('button').setAttribute('aria-expanded','false')});if(!was){q.classList.add('on');q.querySelector('button').setAttribute('aria-expanded','true')}}))}
+/* vídeos siempre dentro de la página (iOS e in-app browsers abrían pantalla completa) */
+$$('video').forEach(v=>{v.playsInline=true;v.setAttribute('playsinline','');v.setAttribute('webkit-playsinline','');v.disablePictureInPicture=true;v.addEventListener('webkitbeginfullscreen',()=>{try{v.webkitExitFullscreen()}catch(e){}});});
 /* ---------- proceso: numbered step carousel, auto-advance like stories ---------- */
 {const rail=$('#stepRail'),ST=$$('.step'),SV=ST.map(x=>x.querySelector('video')),BARS=$$('#stepBars i'),num=$('#stepNum');let cur=0,vis=false,raf=0;
  const center=i=>{const el=ST[i];rail.scrollTo({left:el.offsetLeft-(rail.clientWidth-el.offsetWidth)/2,behavior:RM?'auto':'smooth'})};
